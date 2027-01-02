@@ -1,0 +1,11 @@
+{
+  "name": "townrun",
+  "version": "1.0.0",
+  "dependencies": {
+    "@capacitor/core": "^8",
+    "@capacitor/android": "^8",
+    "@capacitor/local-notifications": "^8",
+    "@capacitor-community/background-geolocation": "^1.2"
+  },
+  "devDependencies": { "@capacitor/cli": "^8" }
+}
