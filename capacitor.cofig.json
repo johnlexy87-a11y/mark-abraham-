@@ -1,0 +1,7 @@
+{
+  "appId": "com.townrun.logistics",
+  "appName": "TownRun",
+  "webDir": "www",
+  "android": { "useLegacyBridge": true },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
